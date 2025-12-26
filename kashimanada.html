@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>鹿島灘攻略サイト</title>
+</head>
+<body>
+  <h1 id="result">---</h1>
+  <button onclick="spin()">どこに行けばヒラメが釣れる？</button>
+
+  <script>
+    const items = [
+      "No.01 波崎",
+      "No.02 波崎",
+      "No.03 波崎",
+      "No.04 波崎",
+      "No.05 矢田部",
+      "No.06 小宮作",
+      "No.07 明石",
+      "No.08 清水",
+      "No.09 小山",
+      "No.10 荒野",
+      "No.11 堺田",
+      "No.12 角折",
+      "No.13 青塚",
+      "No.14 浜津賀",
+      "No.15 武井釜",
+      "No.16 大小志崎",
+      "No.17 上幡木",
+      "No.18 京知釜",
+      "No.19 田子沼",
+      "No.20 上沢",
+      "No.21 別所釜",
+      "No.22 台濁沢",
+      "No.23 台濁沢",
+      "No.24 未建設",
+      "No.25 未建設",
+      "No.26 未建設",
+      "No.27 未建設",
+      "No.28 未建設",
+      "No.29 滝浜",
+      "No.30 勝下",
+      "No.31 冷水",
+      "No.32 野田",
+      "No.33 玉田",
+      "No.34 荒地",
+      "No.35 沢尻",
+      "No.36 上釜",
+      "No.37 成田",
+      "No.38 夏海",
+      "No.39 未建設",
+      "No.40 海の子"
+    ];
+
+    function spin() {
+      const r = Math.floor(Math.random() * items.length);
+      document.getElementById("result").textContent =
+    　items[r] + "に生きなさい";
+    }
+  </script>
+</body>
+</html>
